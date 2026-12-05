@@ -1,5 +1,5 @@
 # 重新注册触发（2026-11-30）
-name: 构建 md / mf 个人光猫专版固件
+name: 构建 hg5382a / zn504xg-d / xg-040g-mf 个人光猫专版固件
 
 # 仅手动触发。个人光猫专版：
 #   - 只保留 PON/ONU 核心（luci-app-onu / pon-status / ponctl / pond / pon-debug）
@@ -30,6 +30,10 @@ jobs:
           # an7581: XG-040G-MD（UBI 版）
           - model: hg5382a
             profile: fiberhome_hg5382a
+            subtarget: an7581
+          # an7581: XG-040G-MD（UBI 版）
+          - model: zn504xg-d
+            profile: znxt_zn504xg-d
             subtarget: an7581
           # an7583: XG-040G-MF（UBI 版，与 MD 分属不同子目标）
           - model: xg-040g-mf
