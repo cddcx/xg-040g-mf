@@ -28,8 +28,8 @@ jobs:
       matrix:
         include:
           # an7581: XG-040G-MD（UBI 版）
-          - model: xg-040g-md
-            profile: nokia_xg-040g-md-ubi
+          - model: hg5382a
+            profile: fiberhome_hg5382a
             subtarget: an7581
           # an7583: XG-040G-MF（UBI 版，与 MD 分属不同子目标）
           - model: xg-040g-mf
