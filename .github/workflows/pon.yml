@@ -46,7 +46,7 @@ jobs:
       FW_BATCH: "O26"
     steps:
       - name: 检出本仓库（配置与脚本）
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: 释放磁盘空间
         run: |
@@ -78,7 +78,7 @@ jobs:
           exit 1
 
       - name: 恢复源码包缓存（dl）
-        uses: actions/cache@v4
+        uses: actions/cache@v7
         with:
           path: cache/dl
           key: dl-v1
@@ -86,7 +86,7 @@ jobs:
             dl-
 
       - name: 恢复编译缓存（ccache，pon 独立前缀）
-        uses: actions/cache@v4
+        uses: actions/cache@v7
         with:
           path: cache/ccache
           key: ccache-pon-${{ matrix.model }}-${{ hashFiles('extra/**') }}
