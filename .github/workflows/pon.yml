@@ -109,7 +109,7 @@ jobs:
       - name: 上传固件
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ matrix.model }}
+          name: pon-${{ matrix.model }}
           path: output/${{ matrix.model }}/
           if-no-files-found: error
           retention-days: 90
@@ -133,7 +133,7 @@ jobs:
       - name: 下载机型的固件
         uses: actions/download-artifact@v4
         with:
-          pattern: *.itb
+          pattern: pon-*
           path: dist
           merge-multiple: true
 
@@ -144,7 +144,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          TAG="$(date +%Y%m%d-%H%M%S)-${GITHUB_RUN_NUMBER}"
+          TAG="pon-$(date +%Y%m%d-%H%M%S)-${GITHUB_RUN_NUMBER}"
           gh release create "$TAG" dist/* \
             --repo "$GITHUB_REPOSITORY" \
             --title "光猫固件 $(date +%Y%m%d-%H%M)" \
