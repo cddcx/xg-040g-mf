@@ -148,4 +148,4 @@ jobs:
           gh release create "$TAG" dist/* \
             --repo "$GITHUB_REPOSITORY" \
             --title "光猫固件 $(date +%Y%m%d-%H%M)" \
-            --notes "机型：hg5382a (airoha/an7581) / xg-040g-mf (airoha/an7583)。" || true
+            --notes "机型：hg5382a (airoha/an7581) / zn504xg-d (airoha/an7581) / xg-040g-mf (airoha/an7583)。" || true
